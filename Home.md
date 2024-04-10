@@ -52,5 +52,5 @@ Finish each branch and merge into `feature branch D1`, when the feature branch i
 
 This way we learn and practice how to write document (big one) and git workflow, especially when collaborating with lots of people (let's say 30 people will work for this project in the future).
 
-Happy coding!
+Happy coding!\
 Anh Tu Duong
