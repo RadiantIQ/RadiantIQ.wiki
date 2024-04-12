@@ -16,6 +16,10 @@ The document consists of 9 parts, each has its own branch. To edit each part, fo
 git fetch origin
 git checkout 6-functional-requirements
 ```
+To update (align) this branch with `1-formalize-documentation-for-d1`:
+```bash
+git pull origin 1-formalize-documentation-for-d1
+```
 Edit this part in `Deliverables/D1/sec/functional-requirements.tex` (installing TeXstudio for an easy editor)
 
 ### 2. Generate document:
